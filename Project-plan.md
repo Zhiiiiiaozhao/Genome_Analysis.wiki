@@ -1,1 +1,8 @@
-...
+##  The aim of the project
+The aim of this project is to analyze the data from the paper:[The draft genome of tropical fruit durian (Durio zibethinus)](nature.com/articles/ng.3972). After finishing the project, I hope I can have the skills and knowledge needed to analyze and interpret genomic data and apply this knowledge to solve real-world biological problems. 
+
+## The workflow of the project
+![Genomoe analysis workflow-导出](https://user-images.githubusercontent.com/128748381/228362708-49145aff-5364-4293-b5b3-2f2106bd3d1c.png)
+
+
+Time frame
