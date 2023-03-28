@@ -5,4 +5,7 @@ The aim of this project is to analyze the data from the paper:[The draft genome 
 ![Genomoe analysis workflow-导出](https://user-images.githubusercontent.com/128748381/228362708-49145aff-5364-4293-b5b3-2f2106bd3d1c.png)
 
 
-Time frame
+## Time frame
+![image](https://user-images.githubusercontent.com/128748381/228367575-2b8f5f6b-9b14-4fd1-9670-1b42dfe561d9.png)
+
+
