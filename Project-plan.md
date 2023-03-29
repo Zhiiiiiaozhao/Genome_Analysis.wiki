@@ -10,6 +10,7 @@ The following chart is the workflow for the whole project, the software used in 
 
 
 ## Time frame
+The table marked the process to do every week, and there are some long running time, these jobs will be finished by sending a batch job to UPPMAX at night or during the weekends.
 ![image](https://user-images.githubusercontent.com/128748381/228536506-27102c0e-1397-425b-9dde-c80174edd3f1.png)
 
 
